@@ -20,3 +20,5 @@ dist/
 
 backend/.venv/
 *.pyc
+backend/__pycache__/
+backend/storage.db
